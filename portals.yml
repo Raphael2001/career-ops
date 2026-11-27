@@ -814,8 +814,7 @@ tracked_companies:
     enabled: true
   - name: Mobileye
     careers_url: https://mobileye.com/careers/
-    scan_method: websearch
-    scan_query: site:mobileye.com "Software Engineer" OR "Backend" OR "Full Stack" OR "Developer"
+    api: https://www.comeet.co/careers-api/2.0/company/mentee_robotics/6A.002/positions
     notes: Public (NASDAQ:MBLY). Jerusalem. Autonomous driving / ADAS (Intel majority-owned).
     enabled: true
   - name: Gett
